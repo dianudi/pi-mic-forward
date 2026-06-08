@@ -1,0 +1,15 @@
+{
+  "name": "pi-mic-forward",
+  "version": "1.0.0",
+  "description": "Forward RaspberryPI mic to other Linux PC.",
+  "main": "index.js",
+  "repository": "http://github.com/dianudi/raspi-mic-forward",
+  "author": "dianudi <144350056+dianudi@users.noreply.github.com>",
+  "license": "MIT",
+  "private": false,
+  "scripts": {
+    "start:server": "node server.js",
+    "start:client": "node client.js"
+  },
+  "type": "module"
+}
